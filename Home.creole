@@ -46,12 +46,13 @@ Neste diretório é armazenado o/ou scripts que serão usados durante o funciona
 **4.2.1- Scripts configuralab.sh**
 Esse script é o responsavel por capturar os valores digitamos no frontend da aplicação e armazenar os valores nas variáveis.
 
-> #!bin/bash
-> 
-> 
-> 
-> 
-> ifconfig :  netmask 
-
+{{{
+#!bin/bash
+$1
+$2
+$3
+$4
+ifconfig $1:$2 $3 netmask $4
+}}}
 
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
