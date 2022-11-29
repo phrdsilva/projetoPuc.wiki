@@ -1,7 +1,8 @@
 #  Introdução
 
- O material disponibilizado foi testado em ambiente virtualizado com sistema operacional Linux. Para estes testes, usamos a distro do Linux Mint, que atualmente se encontra na versão 21. Por ser derivada do Debian, é possível que que esta aplicação funcione também com sistemas da mesma familia.
- O intuito da aplicação é facilitar a vida de qualquer usuário que precise de forma remota, configurar um laboratório com multiplos gateways. E usando alias isso se torna possível. É importante mecionar que, entendemos que  o usuário que usar essa ferramenta tem conhecimento mínimo de internet e rede de computadores.
+O material disponibilizado foi testado em ambiente virtualizado com sistema operacional Linux. Para estes testes, usamos a distro do Linux Mint, que atualmente se encontra na versão 21. Por ser derivada do Debian, é possível que que esta aplicação funcione também com sistemas da mesma familia.
+O intuito da aplicação é facilitar a vida de qualquer usuário que precise de forma remota, configurar um laboratório com multiplos gateways. 
+Isso é possível usando alias, que será brevemente explicada. É importante mecionar que, entendemos que  o usuário que usar essa ferramenta tem conhecimento mínimo de internet e rede de computadores.
 
 # Dependências
 
