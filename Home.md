@@ -22,7 +22,7 @@ Isso é possível usando alias, que será brevemente explicada. É importante me
 
 1. _sudo dpkg -i e o "nome do pacote.deb"_
 
-**4- Organizando o diretório**
+**4- Explicando e Organizando os diretórios**
 
 Neste laboratório, nós movemos a pasta projetoPUC para  /home/projeto/.
 
@@ -32,8 +32,26 @@ Dentro do diretório **projetoPUC** temos os diretórios que fazem parte da apli
 
 ![image](https://user-images.githubusercontent.com/30876148/204548485-eced073d-a510-434f-9ea5-8d7c9bd91299.png)
 
+**4.1- Pasta Server**
 
+Nesta pasta encontra-se todo o funcionamento do programa, é ele o responsavel pelo resultado final da ferramenta:
+![image](https://user-images.githubusercontent.com/30876148/204611077-b34a4d9e-9e79-4b3c-8d3e-e98afdd2220e.png)
 
+É neste arquivo que podemos alterar os diretórios de funcionamento do programa! É nele que definimos de onde os scripts usados nesta aplicação serão executados.
+
+**4.2- Pasta Scripts**
+
+Neste diretório é armazenado o/ou scripts que serão usados durante o funcionamento da ferramenta.
+
+**4.2.1- Scripts configuralab.sh**
+Esse script é o responsavel por capturar os valores digitamos no frontend da aplicação e armazenar os valores nas variáveis.
+
+> #!bin/bash
+> 
+> 
+> 
+> 
+> ifconfig :  netmask 
 
 
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
