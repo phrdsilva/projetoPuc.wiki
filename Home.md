@@ -21,5 +21,17 @@
 
 1. _sudo dpkg -i e o "nome do pacote.deb"_
 
+4- Organizando o diretório
+No caso, deste laboratório, nós movemos a pasta projetoPUC para  /home/projeto/.
+
+![image](https://user-images.githubusercontent.com/30876148/204548237-c6c366cd-34da-412e-8f90-54ff0bbb52cc.png)
+
+Dentro projetoPUC temos os diretórios que fazem parte da aplicação.
+
+![image](https://user-images.githubusercontent.com/30876148/204548485-eced073d-a510-434f-9ea5-8d7c9bd91299.png)
+
+
+
+
 
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
