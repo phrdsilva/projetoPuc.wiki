@@ -48,7 +48,7 @@ Neste diretório é armazenado o/ou scripts que serão usados durante o funciona
 
 **4.3- Pasta Web**
 
-Nesta pasta está configurado a parte do frontend da aplicação, nós iremos subir este contúdo na plataforma Heroku, que nos dará a possibilidade de hospedagem gratuita e nos permitirá a configuração do servidor que estamos abordando, de qualquer lugar. Isso será abordado mais adiante.
+Nesta pasta está configurado a parte do frontend da aplicação, nós iremos subir este contúdo na plataforma Heroku, que nos dará a possibilidade de hospedagem gratuita e nos permitirá a configuração do servidor que estamos abordando de qualquer lugar. Isso será abordado mais adiante.
 
 **4.4- Scripts configuralab.sh**
 
