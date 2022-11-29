@@ -15,14 +15,14 @@ Isso é possível usando alias, que será brevemente explicada. É importante me
 1. _sudo apt-get install dotnet6 -t_
 
 
-2- **Instale o editor de texto de sua prefência.**
+**2- Instale o editor de texto de sua prefência.**
 1. _sudo apt-get install vim -y_
 
-3- **Baixe e instale o editor de códigos [Visual Studio Code](https://code.visualstudio.com/Download)**. No meu caso, baixei para a pasta Downloads. Para instalar digite:
+**3- Baixe e instale o editor de códigos [Visual Studio Code](https://code.visualstudio.com/Download)**. No meu caso, baixei para a pasta Downloads. Para instalar digite:
 
 1. _sudo dpkg -i e o "nome do pacote.deb"_
 
-4- Organizando o diretório
+**4- Organizando o diretório**
 
 Neste laboratório, nós movemos a pasta projetoPUC para  /home/projeto/.
 
