@@ -8,7 +8,7 @@ Isso é possível usando alias, que será brevemente explicada. É importante me
 
  Bom, após instalar o seu servidor, a primeira coisa a se fazer é clonar ou fazer o download deste respositório. Mas, para que tudo fucione como previsto, devemos instalar alguns pacotes que foram utilizados neste laboratório.
 
-1- **Precisamos instalar o pacote dotnet, que para esta ferramenta usamos a versão 6.0.**
+**1- Precisamos instalar o pacote dotnet, que para esta ferramenta usamos a versão 6.0.**
 
 1. _sudo apt-get install dotnet-runtime-6.0 -y_
 1. _sudo apt-get install aspnetcore-runtime-6.0 -y_
@@ -20,9 +20,12 @@ Isso é possível usando alias, que será brevemente explicada. É importante me
 
 **3- Baixe e instale o editor de códigos [Visual Studio Code](https://code.visualstudio.com/Download)**. No meu caso, baixei para a pasta Downloads. Para instalar digite:
 
-1. _sudo dpkg -i e o "nome do pacote.deb"_
+1. _cd /home/projeto/Downloads_
+2. _sudo dpkg -i code_1.73.1-1667967334_amd64.deb_
 
-**4- Explicando e Organizando os diretórios**
+# Diretórios
+
+**4- Explicando e organizando os diretórios**
 
 Neste laboratório, nós movemos a pasta projetoPUC para  /home/projeto/.
 
@@ -49,7 +52,7 @@ Nesta pasta está configurado a parte do frontend da aplicação, nós iremos su
 
 **4.4- Scripts configuralab.sh**
 
-Este simples script é o responsavel por capturar os valores digitamos no frontend da aplicação e armazenar os valores nas variáveis.
+Este simples script é o responsável por capturar os valores digitamos no frontend da aplicação e armazenar seus valores nas variáveis.
 
 ![image](https://user-images.githubusercontent.com/30876148/204614204-959a85fc-89b8-479e-88e3-5d6cc3d637d0.png)
 
