@@ -43,10 +43,17 @@ Nesta pasta encontra-se todo o funcionamento do programa, é ele o responsavel p
 
 Neste diretório é armazenado o/ou scripts que serão usados durante o funcionamento da ferramenta.
 
-**4.2.1- Scripts configuralab.sh**
+**4.3- Pasta Web**
+
+Nesta pasta está configurado a parte do frontend da aplicação, nós iremos subir este contúdo na plataforma Heroku, que nos dará a possibilidade de hospedagem gratuita e nos permitirá a configuração do servidor que estamos abordando, de qualquer lugar. Isso será abordado mais adiante.
+
+**4.4- Scripts configuralab.sh**
+
 Este simples script é o responsavel por capturar os valores digitamos no frontend da aplicação e armazenar os valores nas variáveis.
 
 ![image](https://user-images.githubusercontent.com/30876148/204614204-959a85fc-89b8-479e-88e3-5d6cc3d637d0.png)
+
+
 
 Segue o link para o download de todas as pastas: [ProjetoPuc - Configura Lab](https://drive.google.com/file/d/1UAe6p5OICqaibZLyNVvldxJlakpqdZLV/view?usp=sharing), é necessário fazer a solicitação de acesso.
 
