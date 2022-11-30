@@ -68,6 +68,7 @@ Segue o link para o download de todas as pastas: [ProjetoPuc - Configura Lab](ht
 Uma vez, que tudo acima ficou entendido e todas os diretórios no seus respectivos lugares conforme este material, ao final, teremos o resultado esperado.
 
 **6- Colocando a aplicação para rodar - donet run**
+
 Com o nosso projeto aberto no visual studio code, clicamos em Terminal > Novo Terminal
 
 ![image](https://user-images.githubusercontent.com/30876148/204798982-83bc07f5-afe1-4a88-9606-79fa4625185a.png)
@@ -157,7 +158,7 @@ Logo na primeira linha:
 
 **8 - Redirecionamento de Portas**
 
-Por fim, isso tudo feito acima, não irá funcionar sem um redirecionamento de portas. Parceba que, no arquivo java estamos usando a porta 8585. No seu roteador deve ser feito um redicionamento conforme leitura.
+Por fim, isso tudo feito acima, não irá funcionar sem um redirecionamento de portas. Parceba que, no arquivo java estamos usando a porta 8585. No seu roteador deve ser feito um redicionamento conforme leitura. Isso pode mudar de roteador para roteador, então, busque na internet como fazer este procedimento em seu router.
 
 A solicitação que vier na porta 8585, deve ser redirecionada para a porta 5235 (que é a porta da aplicação).
 Novamente para clarear o entendimento, o resultado seria algo assim, caso tudo esteja certo:
