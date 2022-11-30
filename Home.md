@@ -164,12 +164,12 @@ Por fim, isso tudo feito acima, não irá funcionar sem um redirecionamento de p
 
 Novamente para clarear o entendimento, o resultado seria algo assim, caso tudo esteja certo:
 
-**http://seu_ip_publico:5235/configura/eth0/10/10.1.1.254/255.255.255.0**
+**http://seu_ip_publico:5235/configura/eth0/20/192.168.20.254/255.255.255.0**
  
 * Host do servidor: http://seu_ip_publico:5235/configura/
 * Interface: eth0
-* Alias: 10
-* Endreço IP:10.1.1.254
+* Alias: 20
+* Endreço IP: 192.168.20.254
 * Mascara: 255.255.255.0
 
 Então teremos resultado:
