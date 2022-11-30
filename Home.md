@@ -144,5 +144,29 @@ Acima, podemos ver o campo **Choose a branch to deploy**, este campo vai de acor
 
 Para este laboratório foi gerado a url: [https://configura-lab.herokuapp.com/](https://configura-lab.herokuapp.com/) e, abrindo ela teremos acesso ao frontend da aplicação.
 
-**7. - Alterando o arquivo java no GitHub**
+**7 - Alterando o arquivo java no GitHub**
+
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
+Logo na primeira linha: 
+* var url = "http://seu_endreço_up_público:8585";
+
+![image](https://user-images.githubusercontent.com/30876148/204809940-4ad34459-2119-4a9a-ac7f-a17c8aa9865e.png)
+
+É neste campo que devemos alterar o endereço ip, seja ele fixo (o que é o melhor dos mundos); ou outras soluções como dyndns ou no-ip. Verificar o endereço ip em: [https://meuip.com.br/](https://meuip.com.br/)
+**É muito importante dizer que, após fazer essa alterações você precisará voltar no Heroku e fazer um novo deploy, como já mencionado anteriormente.**
+
+**8 - Redirecionamento de Portas**
+
+Por fim, isso tudo feito acima, não irá funcionar sem um redirecionamento de portas. Parceba que, no arquivo java estamos usando a porta 8585. No seu roteador deve ser feito um redicionamento conforme leitura.
+
+A solicitação que vier na porta 8585, deve ser redirecionada para a porta 5235 (que é a porta da aplicação).
+Novamente para clarear o entendimento, o resultado seria algo assim, caso tudo esteja certo:
+
+**http://seu_ip_publico:5235/configura/eth0/20/10.1.1.254/255.255.255.0**
+ 
+* Host do servidor: http://seu_ip_publico:5235/configura/
+* Interface: eth0
+* Alias: 10
+* Endreço IP:10.1.1.254
+* Mascara: 255.255.255.0
+
