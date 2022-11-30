@@ -40,7 +40,7 @@ Dentro do diretório **projetoPUC** temos os diretórios que fazem parte da apli
 Nesta pasta encontra-se todo o funcionamento do programa, é ele o responsavel pelo resultado final da ferramenta:
 ![image](https://user-images.githubusercontent.com/30876148/204611077-b34a4d9e-9e79-4b3c-8d3e-e98afdd2220e.png)
 
-É neste arquivo que podemos alterar os diretórios de funcionamento do programa! É nele que definimos de onde os scripts usados nesta aplicação serão executados.
+É neste arquivo (program.cs) que podemos alterar os diretórios de funcionamento do programa! É nele que definimos de onde os scripts usados nesta aplicação serão executados.
 
 **4.2- Pasta Scripts**
 
@@ -49,14 +49,16 @@ Neste diretório é armazenado o/ou scripts que serão usados durante o funciona
 **4.3- Pasta Web**
 
 Nesta pasta está configurado a parte do frontend da aplicação, nós iremos subir este contúdo na plataforma Heroku, que nos dará a possibilidade de hospedagem gratuita e nos permitirá a configuração do servidor que estamos abordando de qualquer lugar. Isso será abordado mais adiante.
+![image](https://user-images.githubusercontent.com/30876148/204789928-8bef36f1-8bfd-4414-98cd-e1ae81a440c5.png)
+
 
 **4.4- Scripts configuralab.sh**
 
-Este simples script é o responsável por capturar os valores digitamos no frontend da aplicação e armazenar seus valores nas variáveis.
+Este simples script é o responsável por capturar os valores digitamos no frontend da aplicação, armazenar seus valores nas variáveis e ainda executar o comando para adição de um novo gateway.
 
 ![image](https://user-images.githubusercontent.com/30876148/204614204-959a85fc-89b8-479e-88e3-5d6cc3d637d0.png)
 
-
+Como podemos ver, temos duas frentes! Uma que ficará no servidor e outra que iremos hospedar gratuitamente na plataforma [Heroku] (https://heroku.com/)
 
 Segue o link para o download de todas as pastas: [ProjetoPuc - Configura Lab](https://drive.google.com/file/d/1UAe6p5OICqaibZLyNVvldxJlakpqdZLV/view?usp=sharing), é necessário fazer a solicitação de acesso.
 
