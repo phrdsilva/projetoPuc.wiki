@@ -67,9 +67,68 @@ Segue o link para o download de todas as pastas: [ProjetoPuc - Configura Lab](ht
 # Mãos à obra
 Uma vez, que tudo acima ficou entendido e todas os diretórios no seus respectivos lugares conforme este material, ao final, teremos o resultado esperado.
 
-**5. - Configurando o Heruko**
+**5 - Configurando o Heruko**
 Para configurações do Heruko, usamos este material de referência [Integrando Heroku e GitHub](https://github.com/fabianocostateixeira/eletricalc/wiki/INTEGRANDO-HEROKU-E-GITHUB). 
 No Heroku, apontaremos o nosso respositório do github que contem apenas a parte do frontend da nossa aplicação, **a pasta Web**.
-Em nosso servidor, permanecerá a pasta Server.
+Em nosso servidor, permanecerá **a pasta Server**.
 
+**6- Colocando a aplicação para rodar - donet run**
+Com o nosso projeto aberto no visual studio code, clicamos em Terminal > Novo Terminal
+
+![image](https://user-images.githubusercontent.com/30876148/204798982-83bc07f5-afe1-4a88-9606-79fa4625185a.png)
+
+![image](https://user-images.githubusercontent.com/30876148/204799071-ffd7ead3-8510-48da-94fe-68dde5499151.png)
+
+Neste terminal iremos entrar dentro do diretório **server**.
+
+1. _cd server_
+
+Agora, colocaremos nossa aplicação para rodar com o comando dotnet run.
+
+1. _donet run_
+ou
+1. _sudo donet run_
+
+![image](https://user-images.githubusercontent.com/30876148/204799588-d54eb2bf-5c99-4c8a-a612-1e5090fd91bb.png)
+
+Será montado um servidor web temporário (enquanto a aplicação estiver rodando).
+Note que foram gerados duas formas de acesso, https e http e com portas diferentes.
+
+![image](https://user-images.githubusercontent.com/30876148/204800258-25b0cb0e-679c-4129-b002-e7bc761ddbcc.png)
+
+Se colocarmos o endereço ip do servidor com a porta, não teremos nenhum resultado, pois, a aplicação em c#, precisa dos parametros para aplicar a alteração do ifconfig do servidor. Vamos ao exemplo.
+
+Bom, na imagem podemos ver que temos uma interface (eth0) , um endereço ip (192.168.0.218) e uma mascara (255.255.255.0).
+A ferramenta abordada atenderá de forma simples um modo de criarmos alias para interface que escolhermos (de acordo com o servidor) no frontend.
+
+![image](https://user-images.githubusercontent.com/30876148/204800892-02321f8f-2313-44a3-9c9d-be1d81f62a19.png)
+
+Para saber se está funcionando nossa ferramenta, vamos adicionar uma alias através de uma URL, segue:
+
+**http://192.168.0.218:5235/configura/eth0/20/10.1.1.254/255.255.255.0**
+ 
+Para clarear o entendimento:
+Host do servidor:http://192.168.0.218:5235/configura/
+Interface: eth0
+Alias: 10
+Endreço IP:10.1.1.254
+Mascara:255.255.255.0
+
+No navegador o resultado será este:
+
+![image](https://user-images.githubusercontent.com/30876148/204804026-71589505-d1f7-4590-8c82-05e3c47aac19.png)
+
+Neste momento já teremos os valores que o script citado no item 4.4 precisa para ser executado. Este é o resultado quando verificamos no terminal com o comando:
+
+1._sudo ifconfig_
+
+![image](https://user-images.githubusercontent.com/30876148/204804625-0a0508c6-8e4f-4969-8cba-1ae9c38c5541.png)
+
+
+
+
+
+
+
+**7. - Alterando o arquivo java no GitHub**
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
