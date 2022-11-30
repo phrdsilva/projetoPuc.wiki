@@ -108,11 +108,12 @@ Para saber se está funcionando nossa ferramenta, vamos adicionar uma alias atra
 **http://192.168.0.218:5235/configura/eth0/20/10.1.1.254/255.255.255.0**
  
 Para clarear o entendimento:
-Host do servidor:http://192.168.0.218:5235/configura/
-Interface: eth0
-Alias: 10
-Endreço IP:10.1.1.254
-Mascara:255.255.255.0
+
+* Host do servidor:http://192.168.0.218:5235/configura/
+* Interface: eth0
+* Alias: 10
+* Endreço IP:10.1.1.254
+* Mascara: 255.255.255.0
 
 No navegador o resultado será este:
 
