@@ -67,11 +67,6 @@ Segue o link para o download de todas as pastas: [ProjetoPuc - Configura Lab](ht
 # Mãos à obra
 Uma vez, que tudo acima ficou entendido e todas os diretórios no seus respectivos lugares conforme este material, ao final, teremos o resultado esperado.
 
-**5 - Configurando o Heruko**
-Para configurações do Heruko, usamos este material de referência [Integrando Heroku e GitHub](https://github.com/fabianocostateixeira/eletricalc/wiki/INTEGRANDO-HEROKU-E-GITHUB). 
-No Heroku, apontaremos o nosso respositório do github que contem apenas a parte do frontend da nossa aplicação, **a pasta Web**.
-Em nosso servidor, permanecerá **a pasta Server**.
-
 **6- Colocando a aplicação para rodar - donet run**
 Com o nosso projeto aberto no visual studio code, clicamos em Terminal > Novo Terminal
 
@@ -125,11 +120,21 @@ Neste momento já teremos os valores que o script citado no item 4.4 precisa par
 
 ![image](https://user-images.githubusercontent.com/30876148/204804625-0a0508c6-8e4f-4969-8cba-1ae9c38c5541.png)
 
+Até aqui, estamos testando tudo localmente.
+Lembrando que para funcionar tudo funcionar, precisamos:
+
+* Colocar diretórios sem seus lugares;
+* Rodar a aplicação com o comando _sudo dotnet run_;
+* Testar a url citada acima (Neste material, estamos considerando a porta http);
+* Verificar no terminal do linux se o script foi executado e adicionado o alias configurado com o comando _ifconfig_
+
+Se até aqui, tudo estiver certo, iremos partir para o configuração do Heroku, que nos permitirá fazer essa configuração de qualquer lugar.
 
 
-
-
-
+**6 - Configurando o Heruko**
+Para configurações do Heruko, usamos este material de referência [Integrando Heroku e GitHub](https://github.com/fabianocostateixeira/eletricalc/wiki/INTEGRANDO-HEROKU-E-GITHUB). 
+No Heroku, apontaremos o nosso respositório do github que contem apenas a parte do frontend da nossa aplicação, **a pasta Web**.
+Em nosso servidor, permanecerá **a pasta Server**.
 
 **7. - Alterando o arquivo java no GitHub**
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
