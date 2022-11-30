@@ -101,7 +101,7 @@ A ferramenta abordada atenderá de forma simples um modo de criarmos alias para 
 
 Para saber se está funcionando nossa ferramenta, vamos adicionar uma alias através de uma URL, segue:
 
-**http://192.168.0.218:5235/configura/eth0/20/10.1.1.254/255.255.255.0**
+**http://192.168.0.218:5235/configura/eth0/10/10.1.1.254/255.255.255.0**
  
 Para clarear o entendimento:
 
@@ -149,7 +149,7 @@ Para este laboratório foi gerado a url: [https://configura-lab.herokuapp.com/](
 
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
 Logo na primeira linha: 
-* var url = "http://seu_endreço_up_público:8585";
+* **var url = "http://seu_endreço_up_público:8585"**;
 
 ![image](https://user-images.githubusercontent.com/30876148/204809940-4ad34459-2119-4a9a-ac7f-a17c8aa9865e.png)
 
@@ -160,14 +160,22 @@ Logo na primeira linha:
 
 Por fim, isso tudo feito acima, não irá funcionar sem um redirecionamento de portas. Parceba que, no arquivo java estamos usando a porta 8585. No seu roteador deve ser feito um redicionamento conforme leitura. Isso pode mudar de roteador para roteador, então, busque na internet como fazer este procedimento em seu router.
 
-A solicitação que vier na porta 8585, deve ser redirecionada para a porta 5235 (que é a porta da aplicação).
+**A solicitação que vier na porta 8585, deve ser redirecionada para a porta 5235 (que é a porta da aplicação).**
+
 Novamente para clarear o entendimento, o resultado seria algo assim, caso tudo esteja certo:
 
-**http://seu_ip_publico:5235/configura/eth0/20/10.1.1.254/255.255.255.0**
+**http://seu_ip_publico:5235/configura/eth0/10/10.1.1.254/255.255.255.0**
  
 * Host do servidor: http://seu_ip_publico:5235/configura/
 * Interface: eth0
 * Alias: 10
 * Endreço IP:10.1.1.254
 * Mascara: 255.255.255.0
+
+Então teremos resultado:
+
+![image](https://user-images.githubusercontent.com/30876148/204814978-eb4d9035-6b1a-4a4e-b441-9f13b8aebae6.png)
+
+
+![image](https://user-images.githubusercontent.com/30876148/204814767-e6537a7a-323c-43df-bda1-86e87769d844.png)
 
