@@ -49,6 +49,7 @@ Neste diretório é armazenado o/ou scripts que serão usados durante o funciona
 **4.3- Pasta Web**
 
 Nesta pasta está configurado a parte do frontend da aplicação, nós iremos subir este contúdo na plataforma Heroku, que nos dará a possibilidade de hospedagem gratuita e nos permitirá a configuração do servidor que estamos abordando de qualquer lugar. Isso será abordado mais adiante.
+
 ![image](https://user-images.githubusercontent.com/30876148/204789928-8bef36f1-8bfd-4414-98cd-e1ae81a440c5.png)
 
 
@@ -58,11 +59,12 @@ Este simples script é o responsável por capturar os valores digitamos no front
 
 ![image](https://user-images.githubusercontent.com/30876148/204614204-959a85fc-89b8-479e-88e3-5d6cc3d637d0.png)
 
-Como podemos ver, temos duas frentes! Uma que ficará no servidor e outra que iremos hospedar gratuitamente na plataforma [Heroku] (https://heroku.com/)
+Como podemos ver, temos duas frentes! Uma que ficará no servidor e outra que iremos hospedar gratuitamente na plataforma [Heroku](https://heroku.com/)
 
 Segue o link para o download de todas as pastas: [ProjetoPuc - Configura Lab](https://drive.google.com/file/d/1UAe6p5OICqaibZLyNVvldxJlakpqdZLV/view?usp=sharing), é necessário fazer a solicitação de acesso.
 
-
+# Mãos à obra
+Uma vez, que tudo acima ficou entendido e todas os diretórios no seus respectivos lugares conforme este material, ao final, teremos o resultado esperado.
 
 
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
