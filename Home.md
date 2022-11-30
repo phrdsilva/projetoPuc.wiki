@@ -179,7 +179,7 @@ Então teremos resultado:
 
 ![image](https://user-images.githubusercontent.com/30876148/204814767-e6537a7a-323c-43df-bda1-86e87769d844.png)
 
-# 9- Testando a aplicação com URL do Heroku
+**9- Testando a aplicação com URL do Heroku**
 
 Acessamos a url [https://configura-lab.herokuapp.com/](https://configura-lab.herokuapp.com/) para configuramos um novo gateway através de uma interface amigável, o frontend.
 
