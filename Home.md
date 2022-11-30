@@ -179,3 +179,19 @@ Então teremos resultado:
 
 ![image](https://user-images.githubusercontent.com/30876148/204814767-e6537a7a-323c-43df-bda1-86e87769d844.png)
 
+# **9- Testando a aplicação com URL do Heroku**
+
+Acessamos a url [https://configura-lab.herokuapp.com/](https://configura-lab.herokuapp.com/) para configuramos um novo gateway através de uma interface amigável, o frontend.
+
+Vamos aplicar o seguinte cenário:
+
+![image](https://user-images.githubusercontent.com/30876148/204816807-7b2855d8-b236-467a-9dee-09e4ee18f96f.png)
+
+![image](https://user-images.githubusercontent.com/30876148/204816947-54f15549-af53-414e-a365-379728b2350b.png)
+
+Por fim, segue o resultado no servidor:
+
+![image](https://user-images.githubusercontent.com/30876148/204817164-be308c09-fd12-4d01-b9a4-4b500bbbaf4c.png)
+
+
+É isso. Esperamos que este material consiga ajudar a todos de alguma maneira.
