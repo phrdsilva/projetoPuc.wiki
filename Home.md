@@ -109,7 +109,7 @@ Para saber se está funcionando nossa ferramenta, vamos adicionar uma alias atra
  
 Para clarear o entendimento:
 
-* Host do servidor:http://192.168.0.218:5235/configura/
+* Host do servidor: http://192.168.0.218:5235/configura/
 * Interface: eth0
 * Alias: 10
 * Endreço IP:10.1.1.254
