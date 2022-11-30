@@ -53,11 +53,12 @@ Nesta pasta está configurado a parte do frontend da aplicação, nós iremos su
 ![image](https://user-images.githubusercontent.com/30876148/204789928-8bef36f1-8bfd-4414-98cd-e1ae81a440c5.png)
 
 
-**4.4- Scripts configuralab.sh**
+**4.4- Scripts exec.sh**
 
 Este simples script é o responsável por capturar os valores digitamos no frontend da aplicação, armazenar seus valores nas variáveis e ainda executar o comando para adição de um novo gateway.
 
-![image](https://user-images.githubusercontent.com/30876148/204614204-959a85fc-89b8-479e-88e3-5d6cc3d637d0.png)
+![image](https://user-images.githubusercontent.com/30876148/204796109-8d8a0247-9468-4a77-9138-f07c207be2d2.png)
+
 
 Como podemos ver, temos duas frentes! Uma que ficará no servidor e outra que iremos hospedar gratuitamente na plataforma [Heroku](https://heroku.com/)
 
