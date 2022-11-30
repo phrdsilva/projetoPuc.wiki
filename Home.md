@@ -132,9 +132,17 @@ Se até aqui, tudo estiver certo, iremos partir para o configuração do Heroku,
 
 
 **6 - Configurando o Heruko**
+
 Para configurações do Heruko, usamos este material de referência [Integrando Heroku e GitHub](https://github.com/fabianocostateixeira/eletricalc/wiki/INTEGRANDO-HEROKU-E-GITHUB). 
 No Heroku, apontaremos o nosso respositório do github que contem apenas a parte do frontend da nossa aplicação, **a pasta Web**.
 Em nosso servidor, permanecerá **a pasta Server**.
+Uma observação importante é que, toda vez que fizermos alguma alteração em nosso repositório no git que impacte na aplicação, precisaremos fazer um novo deploy no heroku:
+
+![image](https://user-images.githubusercontent.com/30876148/204808069-0c46c4d3-27f9-43d7-bdce-2e524dcfb7ea.png)
+
+Acima, podemos ver o campo **Choose a branch to deploy**, este campo vai de acordo com o repositório git. Podendo ser Main, Master.. Neste caso, Master.
+
+Para este laboratório foi gerado a url: [https://configura-lab.herokuapp.com/](https://configura-lab.herokuapp.com/) e, abrindo ela teremos acesso ao frontend da aplicação.
 
 **7. - Alterando o arquivo java no GitHub**
 Dentro do arquivo "projetoPuc/scripts/**java.js**", podemos obter um parâmetro muito importante a respeito de como funciona a estrutura do sistema.
